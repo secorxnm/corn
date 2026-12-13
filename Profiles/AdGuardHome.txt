@@ -8,36 +8,18 @@
 
 # Block UniversalLinks anti-redirect & block detection
 ||app-site-association.cdn-apple.com^
-||app-site-association.networking.apple^
-||app-site-association.cdn-apple.com.akadns.net^
 
 # Block xiaomi 
 ||update.miui.com^
-||file.update.miui.com^
 ||flash.sec.miui.com^
 
 # BlockAbcbankDetect
 ||msmp.abchina.com.cn^
 
-# Block Taobao shop page
-||cloud.video.taobao.com^
-||dinamicx.alibabausercontent.com^$important
-
 # Block zijie
-||report.url.cn^$important
 ||tr.byteurl.cn^$important
-||v26-gray.toutiaovod.com^$important
-||cfgc.zztfly.com^$important
-||toblog.volceapplog.com^$important
-||tobapplog.volceapplog.com^$important
+||v3-gray.toutiaovod.com^$important
 
 # Block 随申码 update & ads
 ||video.goofish.com^
 ||cdn.eshimin.com^
-
-# Block kuaishou Live
-||live-native-ws-js.ksapisrv.com^$important
-||live-tm-center.gifshow.com^$important
-||live-native-ws.gifshow.com^$important
-||live-native-ws-idc.gifshow.com^$important
-||djlive.ndcimgs.com^$important
