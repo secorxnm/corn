@@ -1,52 +1,52 @@
-<?xml version="1.0"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <AndroidAttestation>
     <NumberOfKeyboxes>1</NumberOfKeyboxes>
-    <Keybox DeviceID="QTI-c59e89a8e5f8">
+    <Keybox DeviceID="Yurikey78. Xiaomi RKP keybox, can pass strong integrity.Join my group: t.me/yuriiroot">
         <Key algorithm="ecdsa">
             <PrivateKey format="pem">
                 -----BEGIN EC PRIVATE KEY-----
-                MHcCAQEEIKCI4Cz+39TGB4CUjjbL9BSszAknVT+Ifxq00LzUfXPaoAoGCCqGSM49
-                AwEHoUQDQgAELsUsFFSkxqwrhngAuW08t/tcJfk5yFewpSk2FNq1aLyIytRVwDqR
-                7J8I6RPn0Cc4tecFWJaf0cJVjP8eLZnZtQ==
+                MHcCAQEEIKtyy+F3rDeLke4IAub/aN9RMmsCZSSiP96OxpOaKxSGoAoGCCqGSM49
+                AwEHoUQDQgAEFHmkVNivtgVyaj7J5ovI4E4K8sV3y7lN9e3TbpCli/UYVY9PAVz/
+                YAt2h71vf9EG8MwvvD73sZjKnilBZIIY9g==
                 -----END EC PRIVATE KEY-----
             </PrivateKey>
             <CertificateChain>
                 <NumberOfCertificates>4</NumberOfCertificates>
                 <Certificate format="pem">
                     -----BEGIN CERTIFICATE-----
-                    MIICRzCCAeygAwIBAgIQA4+2H7HfBVb2oYaAfSAZdTAKBggqhkjOPQQDAjApMRMw
-                    EQYDVQQKEwpHb29nbGUgTExDMRIwEAYDVQQDEwlEcm9pZCBDQTMwHhcNMjYxMjEz
-                    MTQxMTUxWhcNMjYxMjI2MDAyODI4WjA5MQwwCgYDVQQKEwNURUUxKTAnBgNVBAMT
-                    IDAzOGZiNjFmYjFkZjA1NTZmNmExODY4MDdkMjAxOTc1MFkwEwYHKoZIzj0CAQYI
-                    KoZIzj0DAQcDQgAELsUsFFSkxqwrhngAuW08t/tcJfk5yFewpSk2FNq1aLyIytRV
-                    wDqR7J8I6RPn0Cc4tecFWJaf0cJVjP8eLZnZtaOB5TCB4jAdBgNVHQ4EFgQUB3ho
-                    LNuxPu038Mqa+TnuDYuYOq4wHwYDVR0jBBgwFoAUg/tsZUxS7bUXg7sXNQjHlKdk
-                    Jx4wDwYDVR0TAQH/BAUwAwEB/zAOBgNVHQ8BAf8EBAMCAgQwfwYKKwYBBAHWeQIB
-                    HgRxpQEBA2dPbmVQbHVzBaMBaEFQUFJPVkVEAnhAZjlkNDYxNzM3NmM3NWNjY2Fk
-                    YWRjMWNhYzVkOGRkZjBjMWMzY2Q0MjExOWUwNjdjZWJlNDk0ZTBiZTQyYmRlZAZm
-                    VEFCTEVUBxoBNSfBCGZvcmFuZ2UwCgYIKoZIzj0EAwIDSQAwRgIhAISeZKnbSCc5
-                    jEMlT5oZW+vNliElcc/nMkYCk3IRx8H6AiEA0QW9kl3d3+NZ4C6ffGFaOB/VZfa3
-                    6+HHTTdlNoss2Bg=
+                    MIICRDCCAeugAwIBAgIRAPqKgI+8/hb81hRaqOhsOGcwCgYIKoZIzj0EAwIwKTET
+                    MBEGA1UEChMKR29vZ2xlIExMQzESMBAGA1UEAxMJRHJvaWQgQ0EzMB4XDTI2MTIx
+                    OTA1MzIxOFoXDTI3MDEwMTIyMDcxOFowOTEMMAoGA1UEChMDVEVFMSkwJwYDVQQD
+                    EyBmYThhODA4ZmJjZmUxNmZjZDYxNDVhYThlODZjMzg2NzBZMBMGByqGSM49AgEG
+                    CCqGSM49AwEHA0IABBR5pFTYr7YFcmo+yeaLyOBOCvLFd8u5TfXt026QpYv1GFWP
+                    TwFc/2ALdoe9b3/RBvDML7w+97GYyp4pQWSCGPajgeMwgeAwHQYDVR0OBBYEFOcs
+                    T7FT/r8nKLSkknXAzSRAWjgCMB8GA1UdIwQYMBaAFF9SIM2YfqnPPfzAPjVphrbk
+                    zPngMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQDAgIEMH0GCisGAQQB1nkC
+                    AR4Eb6UBAQNmWGlhb21pBaMBaEFQUFJPVkVEAnhAZDUxZmVmYzJkZWZhNGVlYmQz
+                    OTI0NDQ2YzBmNmY0N2RmZWQ3YTViZGUyNTg0YjU5MzBjMzU0OTIzYzcxN2JlMgZm
+                    VEFCTEVUBxoBNSYxCGVncmVlbjAKBggqhkjOPQQDAgNHADBEAiB6LrZ9a82o6PRU
+                    2yHKQo4H1m3I2o3EmFsY/SDpGLKQxQIgExHPObDFNbyrDhFIM1w9HCZEpCGrjglm
+                    NakSssrharE=
                     -----END CERTIFICATE-----
                 </Certificate>
                 <Certificate format="pem">
                     -----BEGIN CERTIFICATE-----
-                    MIIC7jCCAnWgAwIBAgITPzlQsr437VMvtxFq8clnYKQIwDAKBggqhkjOPQQDAzAp
-                    MRMwEQYDVQQKEwpHb29nbGUgTExDMRIwEAYDVQQDEwlEcm9pZCBDQTIwHhcNMjYx
-                    MjE1MDQwMTUyWhcNMjcwMjIzMDQwMTUxWjApMRMwEQYDVQQKEwpHb29nbGUgTExD
-                    MRIwEAYDVQQDEwlEcm9pZCBDQTMwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAAQE
-                    C7qLGdN4AakqM+R5njZnFRg7rlsR0LnpEiH8VG5nYr+b7EU6Gagc5W4dRYUx85yw
-                    QXqXldYrMwq3JNQTcjhOo4IBejCCAXYwDgYDVR0PAQH/BAQDAgIEMA8GA1UdEwEB
-                    /wQFMAMBAf8wHQYDVR0OBBYEFIP7bGVMUu21F4O7FzUIx5SnZCceMB8GA1UdIwQY
-                    MBaAFMzKUIZMa9tKBuql7EwrS2Js212TMIGNBggrBgEFBQcBAQSBgDB+MHwGCCsG
-                    AQUFBzAChnBodHRwOi8vcHJpdmF0ZWNhLWNvbnRlbnQtNjk4N2Y1NzAtMDAwMC0y
-                    YWQwLTk0ZDUtMjQwNTg4NmJlNjEwLnN0b3JhZ2UuZ29vZ2xlYXBpcy5jb20vMjJi
-                    MTU3OWY2ZGU0MjIwYjg5MTEvY2EuY3J0MIGCBgNVHR8EezB5MHegdaBzhnFodHRw
-                    Oi8vcHJpdmF0ZWNhLWNvbnRlbnQtNjk4N2Y1NzAtMDAwMC0yYWQwLTk0ZDUtMjQw
-                    NTg4NmJlNjEwLnN0b3JhZ2UuZ29vZ2xlYXBpcy5jb20vMjJiMTU3OWY2ZGU0MjIw
-                    Yjg5MTEvY3JsLmNybDAKBggqhkjOPQQDAwNnADBkAjBVlxLQ6Z2sD+xZobASTNmO
-                    Cbv6ijYCOU5K/5GYMveksLgMrrQWqIi7MzAmsn2EN6YCMCNU6/lLBH/zU/4oqtwd
-                    dOTc93DUz/ImzfSIejXWHLE/DCL0Y9ikNDeXXECLoAkN3g==
+                    MIIC8TCCAnagAwIBAgIUAJkVhDPOWLSykZqFw14b92Tyf/cwCgYIKoZIzj0EAwMw
+                    KTETMBEGA1UEChMKR29vZ2xlIExMQzESMBAGA1UEAxMJRHJvaWQgQ0EyMB4XDTI2
+                    MTIyMTA0Mjg1M1oXDTI3MDMwMTA0Mjg1MlowKTETMBEGA1UEChMKR29vZ2xlIExM
+                    QzESMBAGA1UEAxMJRHJvaWQgQ0EzMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE
+                    VTkhAmd7yMnMajHd+3g/RIxyIB1pObI3BhcdsPrwjjgbEynaSvNnbrFE1dw3Ri60
+                    zV+WLMFW5D1Bce+QFJZVqaOCAXowggF2MA4GA1UdDwEB/wQEAwICBDAPBgNVHRMB
+                    Af8EBTADAQH/MB0GA1UdDgQWBBRfUiDNmH6pzz38wD41aYa25Mz54DAfBgNVHSME
+                    GDAWgBTMylCGTGvbSgbqpexMK0tibNtdkzCBjQYIKwYBBQUHAQEEgYAwfjB8Bggr
+                    BgEFBQcwAoZwaHR0cDovL3ByaXZhdGVjYS1jb250ZW50LTY5ODdmNTcwLTAwMDAt
+                    MmFkMC05NGQ1LTI0MDU4ODZiZTYxMC5zdG9yYWdlLmdvb2dsZWFwaXMuY29tLzIy
+                    YjE1NzlmNmRlNDIyMGI4OTExL2NhLmNydDCBggYDVR0fBHsweTB3oHWgc4ZxaHR0
+                    cDovL3ByaXZhdGVjYS1jb250ZW50LTY5ODdmNTcwLTAwMDAtMmFkMC05NGQ1LTI0
+                    MDU4ODZiZTYxMC5zdG9yYWdlLmdvb2dsZWFwaXMuY29tLzIyYjE1NzlmNmRlNDIy
+                    MGI4OTExL2NybC5jcmwwCgYIKoZIzj0EAwMDaQAwZgIxAJumXu7MxVkHRkMZAxtO
+                    +DclsgsQif7DZkySIpGLWG97rE2wEwANbH24NRNdUftWeAIxAMFCas297mX3HmXO
+                    JBKmHrnz7OuJbKW3dxq5+KEUZJkR7ir7DFlF6d0ApSK0udBQtw==
                     -----END CERTIFICATE-----
                 </Certificate>
                 <Certificate format="pem">
